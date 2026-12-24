@@ -5,7 +5,7 @@
 - 🛒 Trabalho com **E-commerce**
 - 🐍 Estudando **Python**
 - 🌍 alavancaai.com
-- 📧 **Email:** contatodropfriends@gmail.com
+- 📧 **Email:** contatofernando@zohomail.com
 - 👨 Pronomes: Ele/Dele
 
 <picture>
